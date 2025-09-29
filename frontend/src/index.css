@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 222 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 84% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 84% 8%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 142 70% 45%;
+    --primary-foreground: 222 84% 4.9%;
+    --primary-glow: 142 60% 55%;
+
+    --secondary: 217 32% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 32% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 142 70% 45%;
+
+    --radius: 0.75rem;
+
+    /* Financial Theme Colors */
+    --expense: 0 72% 51%;
+    --expense-foreground: 0 0% 100%;
+    --savings: 142 76% 36%;
+    --savings-foreground: 0 0% 100%;
+    --income: 174 72% 56%;
+    --income-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(142 76% 46%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)), hsl(174 60% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(174 20% 98%));
+
+    /* Shadows */
+    --shadow-elegant: 0 8px 30px -8px hsl(var(--primary) / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(204 10% 10% / 0.1);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.4);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 204 20% 8%;
+    --foreground: 174 20% 95%;
+
+    --card: 204 15% 10%;
+    --card-foreground: 174 20% 95%;
+
+    --popover: 204 15% 10%;
+    --popover-foreground: 174 20% 95%;
+
+    --primary: 174 72% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 174 72% 66%;
+
+    --secondary: 204 15% 15%;
+    --secondary-foreground: 174 20% 90%;
+
+    --muted: 204 15% 15%;
+    --muted-foreground: 174 10% 65%;
+
+    --accent: 204 15% 20%;
+    --accent-foreground: 174 20% 90%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 43 96% 56%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 204 15% 20%;
+    --input: 204 15% 20%;
+    --ring: 174 72% 56%;
+
+    /* Financial Theme Colors - Dark */
+    --expense: 0 72% 51%;
+    --expense-foreground: 0 0% 100%;
+    --savings: 142 76% 36%;
+    --savings-foreground: 0 0% 100%;
+    --income: 174 72% 56%;
+    --income-foreground: 0 0% 100%;
+
+    /* Gradients - Dark */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(142 76% 46%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)), hsl(174 60% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(204 15% 12%));
+
+    /* Shadows - Dark */
+    --shadow-elegant: 0 8px 30px -8px hsl(var(--primary) / 0.5);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.6);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
