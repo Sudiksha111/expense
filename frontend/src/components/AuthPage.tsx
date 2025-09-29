@@ -25,7 +25,7 @@ const AuthPage = ({ onAuthSuccess }: AuthPageProps) => {
 
     if (isLogin) {
       try {
-        const response = await fetch("https://expensebackend-ochre.vercel.app/api/auth/signin", {
+        const response = await fetch("https://expense-xi-five.vercel.app/api/auth/signin", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ email, password }),
